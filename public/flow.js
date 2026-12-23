@@ -1,4 +1,4 @@
-const postId = '2135451766141465005';
+const postId = '2135822867350560770';
 const post = 'https://x.com/monokern/status/' + postId;
 const get = selector => document.querySelector(selector);
 get('#post').href = post;
