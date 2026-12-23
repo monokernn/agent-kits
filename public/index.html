@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Kits — Opus 5.6 &amp; Astra 6.3</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="flow.js"></script>
+</head>
+<body>
+<header>
+<div class="brand"><span class="trio"><img src="vb-claude-color.svg" alt="Claude"><img src="vb-openai.svg" alt="ChatGPT"><img src="vb-gemini-color.svg" alt="Gemini"></span>Agent Kits</div>
+  <a class="author" href="https://x.com/monokern" target="_blank" rel="noopener"><img src="avatar.jpg" alt="">by <strong>@monokern</strong></a>
+</header>
+<main>
+  <section class="hero">
+    <h1>Opus 5.6 &amp; Astra 6.3<br><span>Less context clutter.</span></h1>
+    <p>Two free toolkits for coding agents. Describe your build once and let a router pick the skills, workflow and prompts.</p>
+    <div id="stage">
+      <div class="switch"><button aria-pressed="true"><img src="vb-claude-color.svg" alt="">Vibe Router</button><button aria-pressed="false"><img src="vb-openai.svg" alt="">Astra Router</button></div>
+      <div class="terminal">
+        <div><em>›</em> 3D racing game with physics</div>
+        <div class="matrix" aria-hidden="true"></div>
+        <div id="report" aria-live="polite"></div>
+        <div class="skills">games-prototype<br>3d-worlds-prototype<br>simulations-prototype</div>
+      </div>
+    </div>
+  </section>
+  <div class="access">
+    <div class="timer">
+      <span id="status">Session timer</span>
+      <time id="clock" role="timer"><span><b>12</b>Hours</span>:<span><b>00</b>Min</span>:<span><b>00</b>Sec</span></time>
+    </div>
+  <section class="card">
+    <div class="bars"><i></i><i></i><i></i></div>
+    <div class="meta"><span id="step"></span><span id="done"></span></div>
+    <form id="link" hidden>
+      <h2 tabindex="-1">Paste the post link</h2>
+      <p>Open <a id="post" target="_blank" rel="noopener">the post</a> on X, tap Share, then Copy link and paste it here.</p>
+      <div class="field"><input aria-label="Post link" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="x.com/monokern/status/…"><button id="paste" type="button">Paste</button></div>
+      <small role="alert"></small>
+      <button class="primary" disabled>Continue <span>→</span></button>
+    </form>
+    <div id="follow" hidden>
+      <h2 tabindex="-1">Follow on X</h2>
+      <p>Follow @monokern, then come back here to open your links.</p>
+      <div class="profile"><img src="avatar.jpg" width="46" alt=""><div><strong>monokern</strong><br>@monokern</div></div>
+      <a class="primary" id="intent" href="https://x.com/monokern?_intent=follow" target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.3 8.4L23.3 22h-6.7l-5.3-7L5.2 22H2l7.8-8.9L1.5 2h6.9l4.8 6.4zM17.5 20h1.8L7.4 3.9H5.5z"/></svg>Follow @monokern</a>
+      <button id="confirm" hidden>I followed, show the links</button>
+    </div>
+    <div id="links" hidden>
+      <h2 tabindex="-1">Your links are ready</h2>
+      <p>Pick a toolkit or try the bonus terminal filter.</p>
+      <a href="https://github.com/monokernn/vibecoding-toolkit" target="_blank" rel="noopener"><img class="mark" src="vb-claude-color.svg" alt="">Vibecoding Toolkit<span>Open ↗</span></a>
+      <a href="https://github.com/monokernn/astra-6.3-toolkit" target="_blank" rel="noopener"><img class="mark" src="vb-openai.svg" alt="">Astra 6.3 Toolkit<span>Open ↗</span></a>
+      <a href="https://github.com/rtk-ai/rtk" target="_blank" rel="noopener"><b class="mark">&gt;_</b>RTK · Bonus<span>Open ↗</span></a>
+    </div>
+    <div class="meta bottom"><button id="back" hidden>← Back</button><span id="saved">Saved on this device</span></div>
+  </section>
+  </div>
+</main>
+<section class="collections">
+  <h2>What you unlock</h2>
+  <div class="shelf">
+    <article><div class="art"><img src="vb-claude-color.svg" alt=""></div><h3>Vibecoding Toolkit</h3><p>49 skills plus Vibe Router. Choose from 300 prompts and 52 workflows for Claude Code, Cursor and more.</p></article>
+    <article><div class="art"><img src="vb-openai.svg" alt=""></div><h3>Astra 6.3 Toolkit</h3><p>40 skills, 192 prompts and 20 workflows for Codex. Start with Astra Router and a one-line brief.</p></article>
+    <article><div class="art" aria-hidden="true">&gt;_</div><h3>Bonus · RTK</h3><p>Trim noisy command output before it reaches your agent. Try it on Git diffs, build logs and test runs.</p></article>
+  </div>
+</section>
+<footer><span>Independent toolkit by <a href="https://x.com/monokern" target="_blank" rel="noopener">@monokern</a></span><span>Links stay available after the timer ends.</span></footer>
+</body></html>
