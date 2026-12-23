@@ -1,6 +1,6 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-:root{color-scheme:dark;--accent:#ff514a;--line:#303033}
+:root{color-scheme:dark;--accent:#ff2424;--line:#303033}
 body{margin:auto;min-height:100svh;display:flex;flex-direction:column;max-width:1320px;padding:0 6%;font:16px "Segoe UI",Arial,sans-serif;background:#090909;color:#f8f8f7}
 header,footer,.meta,.brand,.timer,.profile,.field,#links a,.primary{display:flex;align-items:center}
 header,footer,.meta{justify-content:space-between}
@@ -15,7 +15,7 @@ p{color:#afafb3;line-height:1.5;letter-spacing:-.02em}
 .card{background:linear-gradient(145deg,#19191a,#111112);border:1px solid #343435;border-radius:26px;padding:32px;box-shadow:0 22px 64px #0006}
 .bars{display:flex;gap:6px;margin-bottom:14px}
 i{height:5px;border-radius:5px;background:#343437;flex:1}
-i::before{content:"";display:block;width:0;height:100%;border-radius:5px;background:var(--accent);box-shadow:0 0 9px #ff201bba,0 0 20px #ff362466;transition:width .35s}
+i::before{content:"";display:block;width:0;height:100%;border-radius:5px;background:var(--accent);box-shadow:0 0 9px #ff1616ba,0 0 20px #ff161666;transition:width .35s}
 .filled::before{width:100%}
 .active::before{width:24%}
 .meta{color:#99999f;font:12px Consolas,monospace;letter-spacing:1px;text-transform:uppercase}
@@ -55,7 +55,7 @@ footer a{text-decoration:none;color:#eee}
 .hero p{max-width:490px}
 .timer{padding:16px 21px;justify-content:space-between;border-radius:22px;border:1px solid #2c2c2e;background:#141415;margin-bottom:14px}
 #status,time span{font:12px Consolas,monospace;text-transform:uppercase;letter-spacing:1px;color:#bbb}
-#status:before{content:"";display:inline-block;width:7px;height:7px;background:var(--accent);box-shadow:0 0 10px #ff3427;border-radius:50%;margin-right:10px;vertical-align:2px}
+#status:before{content:"";display:inline-block;width:7px;height:7px;background:var(--accent);box-shadow:0 0 10px #ff2424;border-radius:50%;margin-right:10px;vertical-align:2px}
 time{display:flex;gap:5px;color:#666;font:600 30px/62px Arial}
 time span{text-align:center;font-size:10px}
 time b{display:block;color:white;background:#060607;border-radius:13px;font:650 36px/62px "Segoe UI",sans-serif;font-variant-numeric:tabular-nums;width:62px;letter-spacing:-2px;margin-bottom:7px}
@@ -94,9 +94,9 @@ time{gap:3px}
 .timer{padding:12px 15px;margin-bottom:10px}
 }
 @media(max-width:380px){.card{padding:16px}time b{width:41px;font-size:25px}#status{letter-spacing:0}}
-i::before,#status:before{box-shadow:0 0 12px #ff302b99}
+i::before,#status:before{box-shadow:0 0 12px #ff161699}
 .primary:not(:disabled){background:var(--accent)}
-.primary:not(:disabled):hover{background:#ff746e}
+.primary:not(:disabled):hover{background:#f51d1d}
 #stage{margin-top:24px;background:#111212;border:1px solid var(--line);border-radius:18px;overflow:hidden}
 .switch{display:flex;padding:7px;gap:6px;border-bottom:1px solid var(--line)}
 .switch button{flex:1;padding:12px 0;display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;background:transparent;color:#aaa;border-radius:12px}
@@ -108,13 +108,13 @@ img[src="vb-openai.svg"]{filter:invert(1)}
 em,#report,.skills:before{color:var(--accent);font-style:normal}
 .matrix{display:flex;gap:3px;margin:17px 0}
 .matrix b{height:26px;flex:1;background:#353637;border-radius:2px}
-.matrix b:nth-child(-n+3){background:var(--accent);box-shadow:0 0 12px #ff302b70}
+.matrix b:nth-child(-n+3){background:var(--accent);box-shadow:0 0 12px #ff161670}
 .skills{margin-top:8px;color:#b9baba;border-left:1px solid #444;padding-left:14px;font-size:.92em}
 .mark{width:32px;height:32px;display:grid;place-items:center;color:var(--accent);font:700 22px monospace}
 .art{height:164px;display:grid;place-items:center;background:radial-gradient(#ffffff20 1px,transparent 1px) 0 0/14px 14px,radial-gradient(ellipse at bottom,#633628,#231711)}
 .art img{width:85px}
 article:nth-child(2) .art{background-color:#223545;background-blend-mode:screen,luminosity}
-article:last-child .art{color:var(--accent);font:700 74px monospace;background-color:#511312;background-blend-mode:screen,luminosity}
+article:last-child .art{color:var(--accent);font:700 74px monospace;background-color:#511010;background-blend-mode:screen,luminosity}
 @media(max-width:760px){
  #stage{margin:18px 0 24px}
  .terminal{padding:15px;font-size:14px}
